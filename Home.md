@@ -24,7 +24,8 @@ $ scrapy genspider jobs https://newyork.craigslist.org/search/egr
 
 **4.Editing the Scrapy Spider**
 
-5.Storing the Scraped Data to CSV
+**5.Storing the Scraped Data to CSV**
+
 You can now run your spider and store the output data into CSV, JSON or XML. To store the data into CSV, run the following command in Terminal. The result will be a CSV file called result-titles.csv in your Scrapy spider directory.
 
 
